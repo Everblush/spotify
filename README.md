@@ -21,7 +21,7 @@
 	```
 	- Windows:
 	```cmd
-	git clone https://github.com/Everblush/spotify.git %appdata%\spicetify\Themes\Everblush
+	git clone https://github.com/Everblush/spotify.git %APPDATA%\spicetify\Themes\Everblush
 	```
 3. Now execute these commands to actually apply the theme:
 ```
